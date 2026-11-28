@@ -1,0 +1,6 @@
+{
+  "name": "Argon",
+  "description": "Calm student life and task command center with voice capture, AI task extraction, and external device sync.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
